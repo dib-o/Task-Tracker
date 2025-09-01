@@ -196,7 +196,7 @@ const App = () => {
                   <span className="input-group-text" id="visible-addon">
                     Status
                   </span>
-                  <button onClick={() => setStatus(!status)}>
+                  <button style={{background: "white"}} onClick={() => setStatus(!status)}>
                     {status ? "Completed" : "In-Progress"}
                   </button>
                 </div>

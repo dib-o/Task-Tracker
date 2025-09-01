@@ -27,7 +27,7 @@ html {
 }
 
 button:hover{
-  background: inherit;
+  background: none;
 }
 
 button:disabled {
